@@ -18,36 +18,28 @@ const About = () => {
         <div className="max-w-[1500px] w-full grid sm:grid-cols-2 gap-8 px-4">
           <div data-aos="zoom-in" className="sm:text-right text-4xl font-bold">
             <p>
-              Hi. I'm Tahira Nawaz, nice to meet you. Please take a look around.
+              Hi, I'm Tahira Nawaz — Frontend Engineer focused on modern UI,
+              clean code, and great user experience
             </p>
           </div>
           <div data-aos="zoom-in">
-            {/*
-             */}
             <ul className="list-disc list-inside space-y-2 font-bold">
               <li>
-                6 years of total experience across Frontend Engineering, Web
-                Support, and Quality Assurance (2020 – 2026).
+                Frontend Engineer with 6 years of total experience across
+                frontend development, web support, and QA (2020–2026).
               </li>
               <li>
-                Strong core skills in Vue, React, JavaScript (ES6+), HTML5,
-                CSS3, Tailwind CSS, and cross-browser QA testing.
+                Core stack: Vue.js, React, JavaScript (ES6+), HTML5, CSS3,
+                Tailwind CSS, REST API integration, and cross-browser QA.
               </li>
               <li>
-                Frontend Engineer at TeReSol (Mar 2022 – Sept 2026): Delivered
-                20+ end-to-end use cases for an enterprise web-based banking
-                system, handling UI/UX implementation, seamless API integration,
-                and security/reliability testing.
+                Experience: Built 20+ end-to-end banking system features at
+                TeReSol (Mar 2022 – Sep 2026) after starting in web support and
+                QA at AdMill Communications (Aug 2020 – Mar 2022).
               </li>
               <li>
-                Web Support &amp; QA Associate at Admil Communications (Aug 2020
-                – Mar 2022): Managed website maintenance, cross-browser and
-                device QA testing, bug reporting, and UI updates alongside
-                design and development teams.
-              </li>
-              <li>
-                Focused on clean, accessible interfaces and thorough
-                testing—currently open to remote Frontend Engineer roles.
+                Current status: Focused on clean, accessible interfaces and
+                currently open to remote Frontend Engineer roles.
               </li>
             </ul>
           </div>
