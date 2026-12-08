@@ -6,7 +6,7 @@ import Work from "./components/Work";
 import Contact from "./components/Contact";
 import { useEffect } from "react";
 import AnimatedCursor from "react-animated-cursor";
-
+import { Analytics } from "@vercel/analytics/react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
@@ -17,6 +17,7 @@ function App() {
   });
   return (
     <div>
+      <Analytics />
       <SideNav />
 
       <Home />
